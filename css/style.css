@@ -1,0 +1,178 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.bg-1 {
+    background-color: rgba(15, 17, 19, 0.90);
+}
+
+.navbar-brand:focus {
+    outline: none;
+}
+
+.nav-link {
+    color: #F5F5F5;
+    transition: color 0.3s ease;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #D2B7FA;
+    border-bottom-color: #9BE3F0;
+}
+
+
+.bg-accent {
+    background-color: #D2B7FA;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+}
+
+.text-center {
+    color: #302044;
+}
+
+.text-dark {
+    color: #D2B7FA;
+}
+
+.line {
+    background-color: #9BE3F0;
+    height: 2px;
+    width: 100px;
+}
+
+.star-accent {
+    color: #49345C;
+}
+
+.star-dark {
+    color: #D2B7FA;
+}
+
+.drawer {
+    width: 250px;
+    max-width: 70%;
+}
+
+.drawer-end {
+    margin-right: 0;
+}
+
+.titulo-dark {
+    color: #D2B7FA;
+}
+
+#proyectos section.card {
+    overflow: hidden;
+    cursor: pointer;
+}
+
+#proyectos section.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #49345c9a;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+#proyectos section.card::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #9BE3F0;
+    font-size: 90px;
+    font-weight: 700;
+    line-height: 1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+}
+
+#proyectos section.card:hover::before,
+#proyectos section.card:hover::after {
+    opacity: 1;
+}
+
+.card-img-top {
+    background-color: #ffff;
+}
+
+span {
+    color: #49345C;
+    font-weight: 600;
+}
+
+.text-sobremi {
+    text-align: justify;
+}
+
+.btn-outline {
+    color: #49345C;
+    border-color: #49345C;
+}
+
+.btn-outline:hover {
+    background-color: #49345C;
+    color: #F5F5F5;
+    border-color: #49345C;
+}
+
+
+.redes a i {
+    color: white;
+}
+
+#skill .card {
+    width: 200px;
+    min-width: 200px;
+}
+
+.skill-icon {
+    font-size: 50px;
+    width: 50px;
+    height: 50px;
+    color: #D2B7FA;
+}
+
+#contacto .form-control:focus {
+    border-color: #49345C;
+    box-shadow: 0 0 0 0.25rem rgba(73, 52, 92, 0.25);
+    outline: none;
+}
+
+.footer-text {
+    color: #F5F5F5
+}
+
+footer .redes a {
+    border-color: #D2B7FA !important;
+}
+
+footer .redes a i {
+    color: #D2B7FA;
+}
+
+
+@media (max-width: 576px) {
+    .logo {
+        width: 160px;
+    }
+}

@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <!--Fuente-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!--Iconos-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>MSC Portafolio</title>
+  </head>
+  <body>
+    <header class="sticky-top">
+      <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container">
+          <a class="navbar-brand" href="#inicio"><img class="logo" src="./img/LogoMsoledadC.png" alt="" /> </a>
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end align-items-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+            <div class="drawer-header">
+              <h5 class="drawer-title" id="navbarNavMenuLabel"></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+            </div>
+            <div class="justify-content-end">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#proyectos">Proyectos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#sobremi">Sobre Mí</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#skill">Habilidades</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="inicio" class="p-12 bg-accent">
+        <div class="container d-flex flex-column align-items-center">
+          <img class="avatar img-fluid" src="./img/Diseño sin título (1).png" alt="Foto Perfil" />
+          <h1 class="pt-6 text-center">M. Soledad Cabanillas</h1>
+          <div class="d-flex gap-3 align-items-center py-4">
+            <div class="line"></div>
+            <i class="fa-solid fa-star star-accent"></i>
+            <div class="line"></div>
+          </div>
+          <p class="text-center">Maquetadora Web - Entusiasta - Autodidacta</p>
+        </div>
+      </section>
+      <section id="proyectos" class="bg-1 fg-2 p-12">
+        <div class="container">
+          <div class="d-flex flex-column align-items-center">
+            <h1 class="pt-6 titulo-dark">PROYECTOS</h1>
+            <div class="d-flex gap-3 align-items-center py-4">
+              <div class="line"></div>
+              <i class="fa-solid fa-star star-dark"></i>
+              <div class="line"></div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-12 justify-items-center">
+            <section type="button" class="card" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#LemonDialog">
+              <img src="./img/lemon-pie.jpeg" class="card-img-top" alt="lemon pie" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">Lemon Pie</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="LemonDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">Lemon Pie</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/lemon-pie.jpeg" alt="Lemon Pie" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/Clase3-RecetaLemonPie/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+            <section class="card" type="button" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#BatmanDialog">
+              <img src="./img/CVBatman.png" class="card-img-top" alt="CV Batman" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">CV Batman</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="BatmanDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">CV Batman</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/CVBatman.png" alt="CV Batman" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/MesaDeTrabajo-C22S-PreprocesadorCSS-Sass-BATMAN/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+            <section class="card" type="button" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#SupersDialog">
+              <img src="./img/super.png" class="card-img-top" alt="Súpers" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">Súpers</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="SupersDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">Súpers</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/super.png" alt="Súpers" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/Mesadetrabajo-C14S-Dise-oAdaptativo/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+            <section class="card" type="button" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#PetShopDialog">
+              <img src="./img/petshop.jpeg" class="card-img-top" alt="Pet Shop" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">Pet Shop</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="PetShopDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">Pet Shop</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/petshop.jpeg" alt="Pet Shop" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/Web-PetShop/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+            <section class="card" type="button" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#PizzeriaDialog">
+              <img src="./img/piza.jpeg" class="card-img-top" alt="Pizzería" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">Pizzería</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="PizzeriaDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">Pizzería</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/piza.jpeg" alt="Pizzería" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/Mesadetrabajo-C11S-Flexbox/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+            <section class="card" type="button" style="max-width: 320px" data-bs-toggle="dialog" data-bs-target="#GameShopDialog">
+              <img src="./img/gameshop.jpeg" class="card-img-top" alt="Game Shop" />
+              <div class="card-body">
+                <h4 class="card-title text-center text-dark">Game Shop</h4>
+              </div>
+            </section>
+            <dialog class="dialog pb-6" id="GameShopDialog">
+              <div class="dialog-header">
+                <h1 class="dialog-title">Game Shop</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+              </div>
+              <div class="dialog-body">
+                <img src="./img/gameshop.jpeg" alt="Game Shop" class="img-fluid" />
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid soluta et. Consequuntur qui a, quasi eum adipisci
+                  rem
+                </p>
+              </div>
+              <a
+                type="button"
+                class="btn-outline theme-primary align-items-center"
+                href="https://msoledadc.github.io/Simulacro2-Parcial/"
+                target="blank"
+              >
+                <i class="fa-solid fa-xmark"></i> Visitar Sitio
+              </a>
+            </dialog>
+          </div>
+        </div>
+      </section>
+      <section id="sobremi" class="p-12 bg-accent">
+        <div class="container text-center">
+          <h1 class="pt-6 text-center text-accent">SOBRE MÍ</h1>
+          <div class="d-flex gap-3 justify-content-center align-items-center py-4">
+            <div class="line"></div>
+            <i class="fa-solid fa-star star-accent"></i>
+            <div class="line"></div>
+          </div>
+          <div class="row text-start pt-12">
+            <p class="lg:col-6 text-sobremi">
+              Hola, soy <span>María Soledad Cabanillas,</span> estudiante de la <span>Tecnicatura en Informática de Gestión</span> en la
+              Universidad Nacional de La Pampa, carrera que me permite seguir aprendiendo y ampliando mis conocimientos en el área
+              informática. Me considero una persona autodidacta, creativa y organizada. Mi trayectoria laboral me permitió desarrollar
+              habilidades de gestión, ventas, liderazgo y comunicación que hoy complementan mi perfil.
+            </p>
+            <p class="lg:col-6 text-sobremi">
+              Durante 2022 y 2023 realice un curso de Fullstack Developer, desde entonces, he participado en el desarrollo de sitios web a
+              medida para distintos rubros, como turismo, bienes raíces y logística. Mi objetivo es crear soluciones digitales adaptadas a
+              cada cliente, cuidando tanto el diseño visual como la funcionalidad y la experiencia de navegación en cualquier dispositivo.
+            </p>
+          </div>
+          <a type="button" class="btn-outline theme-inverse text-center mt-6" href="./CV-M.SoledadCabanillas.pdf" target="blank" download>
+            <i class="fa-solid fa-download"></i> Descargar CV
+          </a>
+        </div>
+      </section>
+      <section id="skill" class="bg-1 fg-2 p-12">
+        <div class="container">
+          <div class="d-flex flex-column align-items-center">
+            <h1 class="pt-6 titulo-dark">SKILL</h1>
+            <div class="d-flex gap-3 align-items-center py-4">
+              <div class="line"></div>
+              <i class="fa-solid fa-star star-dark"></i>
+              <div class="line"></div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-12 justify-items-center">
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-html5 skill-icon"></i>
+                <h4 class="card-title text-dark">HTML</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-css3-alt skill-icon"></i>
+                <h4 class="card-title text-dark">CSS</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-js skill-icon"></i>
+                <h4 class="card-title text-dark">JavaScript</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <img src="./img/tailwind.svg" alt="Tailwind CSS" class="skill-icon" />
+                <h4 class="card-title text-dark">Tailwind CSS</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-bootstrap skill-icon"></i>
+                <h4 class="card-title">Bootstrap</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-wordpress skill-icon"></i>
+                <h4 class="card-title text-dark">WordPress</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-github skill-icon"></i>
+                <h4 class="card-title text-dark">GitHub</h4>
+              </div>
+            </section>
+            <section class="card">
+              <div class="card-body d-flex flex-column align-items-center">
+                <i class="fa-brands fa-php skill-icon"></i>
+                <h4 class="card-title text-dark">Php</h4>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section id="contacto" class="bg-accent p-12">
+        <div class="container">
+          <h2 class="pt-6 text-center">CONTACTAME</h2>
+          <div class="d-flex gap-3 justify-content-center align-items-center py-4">
+            <div class="line"></div>
+            <i class="fa-solid fa-star star-accent"></i>
+            <div class="line"></div>
+          </div>
+          <div class="row justify-content-center pt-12">
+            <form action="" class="text-start">
+              <input type="text" class="form-control mb-8" id="NombreCompleto" placeholder="Nombre Completo" />
+              <input type="email" class="form-control mb-8" id="email" placeholder="Email" />
+              <input type="tel" class="form-control mb-8" id="NumeroTel" placeholder="Número de Teléfono" />
+              <textarea class="form-control" id="Mensaje" placeholder="Mensaje"></textarea>
+              <button type="submit" class="btn-outline theme-inverse mt-8"><i class="fa-solid fa-paper-plane"></i>Enviar</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-1">
+      <div class="container">
+        <div class="row justify-content-center pt-12">
+          <div class="lg:col-4 text-center">
+            <h3 class="text-dark">Dirección</h3>
+            <p class="footer-text">Bahía Blanca, Buenos Aires, Argentina</p>
+          </div>
+          <div class="redes lg:col-4 text-center">
+            <h3 class="text-dark">SIGAMOS CONECTADOS</h3>
+            <div class="d-flex gap-4 justify-content-center align-items-center py-4">
+              <a class="text-decoration-none border border-2 border-white rounded-circle p-2" href="#">
+                <i class="fa-brands fa-facebook fa-2x"></i
+              ></a>
+              <a class="text-decoration-none border border-2 border-white rounded-circle p-2" href="#" target="_blank"
+                ><i class="fa-brands fa-instagram fa-2x"></i
+              ></a>
+              <a
+                class="text-decoration-none border border-2 border-white rounded-circle p-2"
+                href="https://www.linkedin.com/in/cabanillassoledad/"
+                target="_blank"
+                ><i class="fa-brands fa-linkedin-in fa-2x"></i
+              ></a>
+              <a
+                class="text-decoration-none border border-2 border-white rounded-circle p-2"
+                href="https://github.com/MSoledadC"
+                target="_blank"
+                ><i class="fa-brands fa-github fa-2x"></i
+              ></a>
+            </div>
+          </div>
+          <div class="lg:col-4 text-center">
+            <h3 class="text-dark">SOBRE MÍ</h3>
+            <p class="footer-text">
+              Desarrolladora web, creativa y autodidacta. Me interesa crear sitios web funcionales, atractivos y adaptados a las necesidades
+              de cada proyecto.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-2 py-3 text-center">
+        <div class="container">Copyright © 2026 M. Soledad Cabanillas. Todos los derechos reservados</div>
+      </div>
+    </footer>
+    <script type="module" src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
