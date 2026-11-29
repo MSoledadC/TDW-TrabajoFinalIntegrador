@@ -115,6 +115,21 @@ body {
     background-color: #ffff;
 }
 
+.dialog-img {
+    border-radius: 20px;
+    background-color: #ffff;
+}
+
+.dialog-p {
+    color: #F5F5F5;
+}
+
+.dialog-btn {
+    width: 50%;
+    margin: auto;
+
+}
+
 span {
     color: #49345C;
     font-weight: 600;
