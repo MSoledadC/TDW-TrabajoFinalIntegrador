@@ -178,6 +178,10 @@ footer .redes a i {
     color: #D2B7FA;
 }
 
+.footer-copy {
+    font-size: 14px;
+}
+
 
 @media (max-width: 781px) {
     .logo {
