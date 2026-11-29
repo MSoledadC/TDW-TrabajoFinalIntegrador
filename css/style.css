@@ -28,7 +28,6 @@ body {
     border-bottom-color: #9BE3F0;
 }
 
-
 .bg-accent {
     background-color: #D2B7FA;
 }
@@ -130,13 +129,13 @@ body {
 
 }
 
+.text-sobremi {
+    text-align: justify;
+}
+
 span {
     color: #49345C;
     font-weight: 600;
-}
-
-.text-sobremi {
-    text-align: justify;
 }
 
 .btn-outline {
@@ -148,11 +147,6 @@ span {
     background-color: #49345C;
     color: #F5F5F5;
     border-color: #49345C;
-}
-
-
-.redes a i {
-    color: white;
 }
 
 #skill .card {
@@ -186,7 +180,7 @@ footer .redes a i {
 }
 
 
-@media (max-width: 780px) {
+@media (max-width: 781px) {
     .logo {
         width: 160px;
     }
@@ -200,8 +194,24 @@ footer .redes a i {
         height: 100px;
     }
 
+    .btn-menu {
+        color: #D2B7FA;
+    }
+
     .footer-vista {
         gap: 12px;
+    }
+
+    .footer-titulos {
+        font-size: 20px;
+    }
+
+    .footer-text {
+        font-size: 16px;
+    }
+
+    .footer-copy {
+        font-size: 12px;
     }
 
 
@@ -210,5 +220,21 @@ footer .redes a i {
 @media (max-width: 575px) {
     .logo {
         width: 160px;
+    }
+
+    .footer-titulos {
+        font-size: 18px;
+    }
+
+    .footer-text {
+        font-size: 14px;
+    }
+
+    .fa-2x {
+        font-size: 1em;
+    }
+
+    .footer-copy {
+        font-size: 10px;
     }
 }
