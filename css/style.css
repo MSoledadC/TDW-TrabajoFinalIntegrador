@@ -126,7 +126,6 @@ body {
 .dialog-btn {
     width: 50%;
     margin: auto;
-
 }
 
 .text-sobremi {
@@ -150,8 +149,8 @@ span {
 }
 
 #skill .card {
-    width: 200px;
-    min-width: 200px;
+    width: 100%;
+    max-width: 200px;
 }
 
 .skill-icon {
@@ -217,8 +216,6 @@ footer .redes a i {
     .footer-copy {
         font-size: 12px;
     }
-
-
 }
 
 @media (max-width: 575px) {
