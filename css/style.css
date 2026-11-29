@@ -171,7 +171,28 @@ footer .redes a i {
 }
 
 
-@media (max-width: 576px) {
+@media (max-width: 780px) {
+    .logo {
+        width: 160px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .footer-vista {
+        gap: 12px;
+    }
+
+
+}
+
+@media (max-width: 575px) {
     .logo {
         width: 160px;
     }

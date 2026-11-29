@@ -19,7 +19,7 @@
   </head>
   <body>
     <header class="sticky-top">
-      <nav class="navbar sm:navbar-expand bg-1 fg-2">
+      <nav class="navbar md:navbar-expand bg-1 fg-2">
         <div class="container">
           <a class="navbar-brand" href="#inicio"><img class="logo" src="./img/LogoMsoledadC.png" alt="" /> </a>
           <button
@@ -251,7 +251,7 @@
         </div>
       </section>
       <section id="sobremi" class="p-12 bg-accent">
-        <div class="container text-center">
+        <div class="container text-center p-12">
           <h1 class="pt-6 text-center text-accent">SOBRE MÍ</h1>
           <div class="d-flex gap-3 justify-content-center align-items-center py-4">
             <div class="line"></div>
@@ -276,9 +276,9 @@
           </a>
         </div>
       </section>
-      <section id="skill" class="bg-1 fg-2 p-12">
+      <section id="skill" class="bg-1 fg-2">
         <div class="container">
-          <div class="d-flex flex-column align-items-center">
+          <div class="d-flex flex-column align-items-center p-12">
             <h1 class="pt-6 titulo-dark">SKILL</h1>
             <div class="d-flex gap-3 align-items-center py-4">
               <div class="line"></div>
@@ -286,7 +286,7 @@
               <div class="line"></div>
             </div>
           </div>
-          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-12 justify-items-center">
+          <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4 gap-6 p-12 justify-items-center">
             <section class="card">
               <div class="card-body d-flex flex-column align-items-center">
                 <i class="fa-brands fa-html5 skill-icon"></i>
@@ -338,15 +338,15 @@
           </div>
         </div>
       </section>
-      <section id="contacto" class="bg-accent p-12">
-        <div class="container">
+      <section id="contacto" class="bg-accent">
+        <div class="container p-12">
           <h2 class="pt-6 text-center">CONTACTAME</h2>
           <div class="d-flex gap-3 justify-content-center align-items-center py-4">
             <div class="line"></div>
             <i class="fa-solid fa-star star-accent"></i>
             <div class="line"></div>
           </div>
-          <div class="row justify-content-center pt-12">
+          <div class="justify-content-center pt-12">
             <form action="" class="text-start">
               <input type="text" class="form-control mb-8" id="NombreCompleto" placeholder="Nombre Completo" />
               <input type="email" class="form-control mb-8" id="email" placeholder="Email" />
@@ -360,13 +360,13 @@
     </main>
     <footer class="bg-1">
       <div class="container">
-        <div class="row justify-content-center pt-12">
+        <div class="row justify-content-center pt-12 footer-vista">
           <div class="lg:col-4 text-center">
             <h3 class="text-dark">Dirección</h3>
             <p class="footer-text">Bahía Blanca, Buenos Aires, Argentina</p>
           </div>
           <div class="redes lg:col-4 text-center">
-            <h3 class="text-dark">SIGAMOS CONECTADOS</h3>
+            <h3 class="text-dark">Sigamos Conectados</h3>
             <div class="d-flex gap-4 justify-content-center align-items-center py-4">
               <a class="text-decoration-none border border-2 border-white rounded-circle p-2" href="#">
                 <i class="fa-brands fa-facebook fa-2x"></i
@@ -388,8 +388,8 @@
               ></a>
             </div>
           </div>
-          <div class="lg:col-4 text-center">
-            <h3 class="text-dark">SOBRE MÍ</h3>
+          <div class="lg:col-4 col-12 text-center">
+            <h3 class="text-dark">Sobre Mí</h3>
             <p class="footer-text">
               Desarrolladora web, creativa y autodidacta. Me interesa crear sitios web funcionales, atractivos y adaptados a las necesidades
               de cada proyecto.
@@ -398,7 +398,7 @@
         </div>
       </div>
       <div class="bg-2 py-3 text-center">
-        <div class="container">Copyright © 2026 M. Soledad Cabanillas. Todos los derechos reservados</div>
+        <div class="container text-dark">Copyright © 2026 M. Soledad Cabanillas. Todos los derechos reservados</div>
       </div>
     </footer>
     <script type="module" src="./js/bootstrap.bundle.min.js"></script>
