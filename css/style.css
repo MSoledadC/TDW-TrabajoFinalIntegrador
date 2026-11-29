@@ -59,6 +59,10 @@ body {
     color: #D2B7FA;
 }
 
+.inicio-titulo {
+    font-size: 40px;
+}
+
 .drawer {
     width: 250px;
     max-width: 70%;
@@ -70,6 +74,29 @@ body {
 
 .titulo-dark {
     color: #D2B7FA;
+}
+
+.titulos {
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.card-img-top {
+    background-color: #ffff;
+}
+
+.dialog-img {
+    border-radius: 20px;
+    background-color: #ffff;
+}
+
+.dialog-p {
+    color: #F5F5F5;
+}
+
+.dialog-btn {
+    width: 50%;
+    margin: auto;
 }
 
 #proyectos section.card {
@@ -108,24 +135,6 @@ body {
 #proyectos section.card:hover::before,
 #proyectos section.card:hover::after {
     opacity: 1;
-}
-
-.card-img-top {
-    background-color: #ffff;
-}
-
-.dialog-img {
-    border-radius: 20px;
-    background-color: #ffff;
-}
-
-.dialog-p {
-    color: #F5F5F5;
-}
-
-.dialog-btn {
-    width: 50%;
-    margin: auto;
 }
 
 .text-sobremi {
@@ -195,6 +204,10 @@ footer .redes a i {
     .avatar {
         width: 100px;
         height: 100px;
+    }
+
+    .titulos {
+        font-size: 30px;
     }
 
     .btn-menu {
