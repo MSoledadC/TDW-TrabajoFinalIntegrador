@@ -176,7 +176,7 @@ span {
 }
 
 .footer-text {
-    color: #F5F5F5
+    color: #F5F5F5;
 }
 
 footer .redes a {
@@ -212,6 +212,28 @@ footer .redes a i {
 
     .btn-menu {
         color: #D2B7FA;
+    }
+
+    .drawer {
+        height: fit-content;
+        max-height: 85vh;
+        padding-top: 8px;
+        padding-bottom: 12px;
+    }
+
+    .drawer .drawer-header {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .drawer .navbar-nav {
+        gap: 4px;
+    }
+
+    .drawer .nav-link {
+        font-size: 14px;
+        padding-top: 6px;
+        padding-bottom: 6px;
     }
 
     .footer-vista {
